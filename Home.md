@@ -8,6 +8,4 @@
 ---
 
 **Table of Contents**
-- [Javascript](javascript)
-- [Sass](sass)
-- [Miscellaneous](miscellaneous)
+- [Code Style](Code Style)
