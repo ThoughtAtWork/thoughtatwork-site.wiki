@@ -15,6 +15,7 @@
 
 ### Scss
 **Naming Structure**
+<br>
 Must use [BEM](http://getbem.com/introduction/) for Scss naming structure
 <br>
 <br>
