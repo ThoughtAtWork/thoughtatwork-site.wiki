@@ -5,7 +5,8 @@
 - Sparse is better than dense.
 - Readability counts.
 
-## Scss
+---
+# Scss
 **Naming Structure**
 <br>
 Must use [BEM](http://getbem.com/introduction/) for Scss naming structure
@@ -18,7 +19,9 @@ Vars should ONLY consist of global shared values. If a style attribute is compon
 **Avoid `@extend` at all costs**  
 It makes the inspector extremely "noisy" when debugging and causes a substantial increase of CPU/RAM usage when compiling
 
-## Code Style
+---
+
+# Code Style
 Coding styles for both the JavaScript and Sass need to be agreed upon and strictly enforced for the sake of long-term maintainability
 <br>
 <br>
