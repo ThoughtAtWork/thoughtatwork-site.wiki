@@ -5,7 +5,7 @@
 - Sparse is better than dense.
 - Readability counts.
 
-----
+---
 
 **Table of Contents**
 - [Javascript](javascript)
