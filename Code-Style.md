@@ -7,7 +7,7 @@ Coding styles for both the JavaScript and Sass need to be agreed upon and strict
 Keep it indented by 4
 <br>
 <br>
-## Linting Recommendations**  
+## Linting Recommendations  
 At the moment there will be no linting but in the future if there is some required look below
 <br>
 <br>
