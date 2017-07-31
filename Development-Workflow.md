@@ -11,7 +11,8 @@
 
 ## Creating new components
 * Note: If you'd like to view the component you're working on, create a nunjucks file within the pages directory with your first name as the title of it `source/pages/yourName.njk`. This is easy to do right now by just copying the file I've created called `source/pages/jacob.njk` and pasting it with a different name.
-#### For each new component...
+### For each new component...
+#### Create a new git branch, if you don't know the git commands read through [this guide](https://github.com/ThoughtAtWork/thoughtatwork.github.io/wiki/Create-a-new-branch-with-git-and-manage-branches)
 1. Create a new partial nunjucks file within the components folder (`source/pages/components/partial.njk`) and name it whatever component you're creating. For this example I called mine `example.njk`
 2. Include this one in whatever page you're working off of, I did mine in the `jacob.njk` page with the line `{% include "partials/example.njk" %}`. To include any new nunjucks partial you're making simply include it via `{% include "partials/NAMEOFPARTIAL.njk" %}` inside the content block within the page file you're creating ex:
 ```
